@@ -36,10 +36,17 @@ The system uses a webcam to track hand movements and translates the captured mov
 
 - `cad/` - Mechanical designs and CAD files.
 - `code/` - Computer vision and embedded programming.
+- `images/` - Project images.
 
 ## Demonstration
 
 [![KC Precision Arm Demonstration](https://img.youtube.com/vi/olwDLI7SHLY/0.jpg)](https://youtube.com/shorts/olwDLI7SHLY)
+
+## Project Photos
+
+![KC Precision Arm - Image 1](images/IMG_5426.JPG)
+
+![KC Precision Arm - Image 2](images/IMG_5427.JPG)
 
 ## Development
 
